@@ -1,0 +1,6 @@
+{
+  "name": "PCA - Student Inquiry System",
+  "description": "A comprehensive student inquiry and token management system with role-based access for admins and super admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
